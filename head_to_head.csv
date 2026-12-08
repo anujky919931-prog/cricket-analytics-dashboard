@@ -1,0 +1,894 @@
+Team_A,Team_B,Total_Matches,Team_A_Wins,Team_B_Wins,No_Result_or_Tie,Team_A_Win_Pct,Team_B_Win_Pct
+New Zealand,Pakistan,49,23,24,2,46.94,48.98
+England,West Indies,39,19,19,1,48.72,48.72
+Australia,India,37,12,22,3,32.43,59.46
+India,New Zealand,36,20,13,3,55.56,36.11
+India,West Indies,36,22,12,2,61.11,33.33
+India,South Africa,36,21,14,1,58.33,38.89
+England,India,35,16,18,1,45.71,51.43
+India,Sri Lanka,33,22,9,2,66.67,27.27
+Pakistan,Sri Lanka,33,20,13,0,60.61,39.39
+England,Pakistan,32,21,9,2,65.62,28.12
+England,New Zealand,31,17,10,4,54.84,32.26
+Australia,Pakistan,31,14,15,2,45.16,48.39
+South Africa,West Indies,30,15,15,0,50.0,50.0
+New Zealand,Sri Lanka,29,17,9,3,58.62,31.03
+Australia,South Africa,28,19,9,0,67.86,32.14
+England,South Africa,28,13,14,1,46.43,50.0
+Australia,West Indies,27,16,11,0,59.26,40.74
+Bangladesh,Pakistan,27,5,22,0,18.52,81.48
+Australia,Sri Lanka,27,15,11,1,55.56,40.74
+Bangladesh,Zimbabwe,27,18,9,0,66.67,33.33
+Pakistan,South Africa,26,14,12,0,53.85,46.15
+Australia,England,26,12,12,2,46.15,46.15
+New Zealand,West Indies,25,13,6,6,52.0,24.0
+New Zealand,South Africa,25,10,15,0,40.0,60.0
+Pakistan,West Indies,24,17,4,3,70.83,16.67
+Cambodia,Indonesia,24,8,14,2,33.33,58.33
+Bangladesh,Sri Lanka,23,9,14,0,39.13,60.87
+Pakistan,Zimbabwe,22,19,3,0,86.36,13.64
+Hong Kong,Malaysia,22,10,12,0,45.45,54.55
+Australia,New Zealand,22,15,5,2,68.18,22.73
+Bangladesh,New Zealand,22,5,16,1,22.73,72.73
+Bangladesh,West Indies,22,8,12,2,36.36,54.55
+Sri Lanka,West Indies,21,11,10,0,52.38,47.62
+England,Sri Lanka,21,17,4,0,80.95,19.05
+Rwanda,Uganda,20,0,20,0,0.0,100.0
+Namibia,Zimbabwe,19,8,11,0,42.11,57.89
+Kenya,Uganda,18,6,12,0,33.33,66.67
+South Africa,Sri Lanka,18,12,5,1,66.67,27.78
+Ireland,Zimbabwe,18,8,8,2,44.44,44.44
+India,Pakistan,18,14,3,1,77.78,16.67
+Bangladesh,India,18,1,17,0,5.56,94.44
+India,Zimbabwe,17,14,3,0,82.35,17.65
+Tanzania,Uganda,16,3,12,1,18.75,75.0
+Netherlands,Scotland,16,7,9,0,43.75,56.25
+Malaysia,Singapore,15,11,3,1,73.33,20.0
+Indonesia,Philippines,14,5,8,1,35.71,57.14
+Nigeria,Uganda,14,1,13,0,7.14,92.86
+Ireland,Netherlands,14,7,7,0,50.0,50.0
+Australia,Bangladesh,14,10,4,0,71.43,28.57
+Gibraltar,Malta,14,2,11,1,14.29,78.57
+Kenya,Nigeria,14,11,3,0,78.57,21.43
+Nigeria,Sierra Leone,14,13,1,0,92.86,7.14
+Bahrain,Kuwait,13,4,9,0,30.77,69.23
+Nepal,Netherlands,13,5,6,2,38.46,46.15
+Hong Kong,Nepal,13,5,6,2,38.46,46.15
+Ireland,United Arab Emirates,13,6,7,0,46.15,53.85
+Nepal,United Arab Emirates,13,7,6,0,53.85,46.15
+Malawi,Rwanda,12,5,7,0,41.67,58.33
+South Africa,Zimbabwe,12,11,0,1,91.67,0.0
+Indonesia,South Korea,12,7,5,0,58.33,41.67
+Bermuda,Cayman Islands,12,10,2,0,83.33,16.67
+Canada,United States of America,12,3,7,2,25.0,58.33
+Nigeria,Rwanda,12,9,2,1,75.0,16.67
+Kenya,Rwanda,11,10,1,0,90.91,9.09
+Hong Kong,Kuwait,11,5,5,1,45.45,45.45
+Sri Lanka,Zimbabwe,11,7,4,0,63.64,36.36
+Bulgaria,Romania,11,1,10,0,9.09,90.91
+Ireland,Scotland,11,7,3,1,63.64,27.27
+Bahrain,Qatar,11,3,7,1,27.27,63.64
+Bahrain,Malaysia,11,7,4,0,63.64,36.36
+Oman,United Arab Emirates,11,6,5,0,54.55,45.45
+Rwanda,Tanzania,11,1,10,0,9.09,90.91
+Botswana,Uganda,10,0,10,0,0.0,100.0
+Belgium,Malta,10,8,2,0,80.0,20.0
+Hong Kong,Oman,10,3,7,0,30.0,70.0
+Croatia,Spain,10,0,10,0,0.0,100.0
+Malaysia,Thailand,10,9,0,1,90.0,0.0
+Indonesia,Myanmar,10,10,0,0,100.0,0.0
+India,Ireland,10,8,2,0,80.0,20.0
+Malta,Romania,10,5,5,0,50.0,50.0
+Nepal,Oman,10,7,2,1,70.0,20.0
+Bulgaria,Serbia,10,7,3,0,70.0,30.0
+Malaysia,Nepal,10,0,10,0,0.0,100.0
+Bhutan,Thailand,9,3,6,0,33.33,66.67
+Austria,Germany,9,2,7,0,22.22,77.78
+Guernsey,Jersey,9,2,7,0,22.22,77.78
+Finland,Sweden,9,4,4,1,44.44,44.44
+Namibia,Uganda,9,8,1,0,88.89,11.11
+Bangladesh,South Africa,9,0,9,0,0.0,100.0
+Cyprus,Estonia,9,5,4,0,55.56,44.44
+Ireland,West Indies,9,3,4,2,33.33,44.44
+Indonesia,Thailand,9,3,6,0,33.33,66.67
+Austria,Romania,9,5,3,1,55.56,33.33
+Botswana,Rwanda,9,1,8,0,11.11,88.89
+Canada,Cayman Islands,9,9,0,0,100.0,0.0
+Bangladesh,Ireland,9,5,3,1,55.56,33.33
+Eswatini,Mozambique,9,5,2,2,55.56,22.22
+Bahamas,Bermuda,9,0,8,1,0.0,88.89
+Rwanda,Sierra Leone,9,8,1,0,88.89,11.11
+Austria,Hungary,8,7,1,0,87.5,12.5
+Indonesia,Sweden,8,1,7,0,12.5,87.5
+Kuwait,Qatar,8,6,2,0,75.0,25.0
+Denmark,Germany,8,3,5,0,37.5,62.5
+Ghana,Rwanda,8,3,4,1,37.5,50.0
+Bahrain,Indonesia,8,7,1,0,87.5,12.5
+Hong Kong,Qatar,8,5,2,1,62.5,25.0
+New Zealand,Zimbabwe,8,8,0,0,100.0,0.0
+Gibraltar,Portugal,8,0,8,0,0.0,100.0
+Hong Kong,Singapore,8,7,1,0,87.5,12.5
+Indonesia,Japan,8,2,6,0,25.0,75.0
+Bangladesh,Netherlands,8,6,1,1,75.0,12.5
+Philippines,South Korea,8,6,2,0,75.0,25.0
+Bhutan,Maldives,8,4,4,0,50.0,50.0
+Ireland,Oman,7,5,2,0,71.43,28.57
+Ireland,South Africa,7,1,6,0,14.29,85.71
+Bhutan,Myanmar,7,7,0,0,100.0,0.0
+Netherlands,United Arab Emirates,7,5,2,0,71.43,28.57
+Botswana,Kenya,7,1,6,0,14.29,85.71
+Qatar,Saudi Arabia,7,4,2,1,57.14,28.57
+Japan,Mongolia,7,6,0,1,85.71,0.0
+Canada,Oman,7,4,3,0,57.14,42.86
+Namibia,Scotland,7,4,3,0,57.14,42.86
+Bulgaria,Gibraltar,7,4,3,0,57.14,42.86
+Bahrain,Malawi,7,7,0,0,100.0,0.0
+Bahrain,Oman,7,2,5,0,28.57,71.43
+Costa Rica,Mexico,7,1,6,0,14.29,85.71
+Namibia,Oman,7,4,2,1,57.14,28.57
+Bahrain,Saudi Arabia,7,5,2,0,71.43,28.57
+Bahrain,Bhutan,7,7,0,0,100.0,0.0
+Singapore,Thailand,7,6,1,0,85.71,14.29
+Finland,Norway,7,3,4,0,42.86,57.14
+Germany,Spain,7,3,4,0,42.86,57.14
+France,Malta,7,4,3,0,57.14,42.86
+Ghana,Nigeria,7,0,7,0,0.0,100.0
+France,Norway,7,4,3,0,57.14,42.86
+Germany,Italy,6,3,3,0,50.0,50.0
+Bahamas,Cayman Islands,6,0,6,0,0.0,100.0
+Bahrain,Hong Kong,6,3,2,1,50.0,33.33
+Ghana,Sierra Leone,6,2,4,0,33.33,66.67
+Kuwait,Malaysia,6,2,4,0,33.33,66.67
+Malaysia,Papua New Guinea,6,2,4,0,33.33,66.67
+Isle of Man,Spain,6,0,5,1,0.0,83.33
+Malta,Portugal,6,0,6,0,0.0,100.0
+Hungary,Romania,6,1,5,0,16.67,83.33
+Botswana,Nigeria,6,1,5,0,16.67,83.33
+Czech Republic,Romania,6,2,4,0,33.33,66.67
+Malaysia,Vanuatu,6,3,3,0,50.0,50.0
+Maldives,Thailand,6,2,4,0,33.33,66.67
+Bahrain,United Arab Emirates,6,2,4,0,33.33,66.67
+Austria,Czech Republic,6,5,1,0,83.33,16.67
+Bahrain,Singapore,6,5,0,1,83.33,0.0
+Bangladesh,United Arab Emirates,6,4,2,0,66.67,33.33
+Denmark,Jersey,6,0,6,0,0.0,100.0
+Netherlands,Oman,6,4,2,0,66.67,33.33
+Botswana,Lesotho,6,6,0,0,100.0,0.0
+Hong Kong,United Arab Emirates,6,2,4,0,33.33,66.67
+Austria,Norway,6,4,2,0,66.67,33.33
+Scotland,United Arab Emirates,6,4,2,0,66.67,33.33
+Rwanda,Zambia,6,3,3,0,50.0,50.0
+Namibia,Netherlands,6,1,4,1,16.67,66.67
+Nepal,Papua New Guinea,6,4,2,0,66.67,33.33
+Czech Republic,Luxembourg,6,4,2,0,66.67,33.33
+Kuwait,United Arab Emirates,6,1,5,0,16.67,83.33
+Denmark,Finland,6,5,1,0,83.33,16.67
+Austria,Luxembourg,5,4,1,0,80.0,20.0
+Germany,Norway,5,3,2,0,60.0,40.0
+Scotland,Zimbabwe,5,1,4,0,20.0,80.0
+Papua New Guinea,Vanuatu,5,5,0,0,100.0,0.0
+Netherlands,Zimbabwe,5,2,2,1,40.0,40.0
+Norway,Sweden,5,4,1,0,80.0,20.0
+Nigeria,Tanzania,5,1,3,1,20.0,60.0
+Qatar,United Arab Emirates,5,0,5,0,0.0,100.0
+Bermuda,Panama,5,5,0,0,100.0,0.0
+Oman,Papua New Guinea,5,4,1,0,80.0,20.0
+Bermuda,Canada,5,1,3,1,20.0,60.0
+Ireland,New Zealand,5,0,5,0,0.0,100.0
+Malaysia,Saudi Arabia,5,3,2,0,60.0,40.0
+Kenya,Tanzania,5,3,2,0,60.0,40.0
+Botswana,Namibia,5,0,5,0,0.0,100.0
+Botswana,Sierra Leone,5,5,0,0,100.0,0.0
+Brazil,Mexico,5,3,2,0,60.0,40.0
+Namibia,Nigeria,5,4,1,0,80.0,20.0
+Austria,Sweden,5,3,2,0,60.0,40.0
+Oman,Scotland,5,0,5,0,0.0,100.0
+Norway,Portugal,5,1,4,0,20.0,80.0
+Croatia,Cyprus,5,1,4,0,20.0,80.0
+Indonesia,Malaysia,5,0,5,0,0.0,100.0
+Cyprus,Finland,5,1,4,0,20.0,80.0
+Luxembourg,Switzerland,5,2,3,0,40.0,60.0
+Malaysia,Qatar,5,1,3,1,20.0,60.0
+Malta,Switzerland,5,1,4,0,20.0,80.0
+Czech Republic,Hungary,5,3,1,1,60.0,20.0
+Argentina,Mexico,5,5,0,0,100.0,0.0
+Austria,Slovenia,5,5,0,0,100.0,0.0
+Argentina,Brazil,5,3,0,2,60.0,0.0
+Austria,Belgium,5,5,0,0,100.0,0.0
+Bermuda,United States of America,5,2,3,0,40.0,60.0
+Ireland,Kenya,5,5,0,0,100.0,0.0
+Ireland,Pakistan,5,1,4,0,20.0,80.0
+Japan,Philippines,5,5,0,0,100.0,0.0
+Cook Islands,Vanuatu,5,4,1,0,80.0,20.0
+Samoa,Vanuatu,5,3,2,0,60.0,40.0
+Hong Kong,Scotland,5,1,4,0,20.0,80.0
+Gibraltar,Serbia,5,5,0,0,100.0,0.0
+Saudi Arabia,Thailand,5,5,0,0,100.0,0.0
+Bahrain,Thailand,5,3,1,1,60.0,20.0
+West Indies,Zimbabwe,5,4,1,0,80.0,20.0
+Germany,Guernsey,4,2,2,0,50.0,50.0
+Bahrain,Rwanda,4,4,0,0,100.0,0.0
+France,Luxembourg,4,3,1,0,75.0,25.0
+England,Ireland,4,2,1,1,50.0,25.0
+Ghana,Uganda,4,0,4,0,0.0,100.0
+Guernsey,Isle of Man,4,3,0,1,75.0,0.0
+Fiji,Vanuatu,4,1,3,0,25.0,75.0
+France,Portugal,4,1,3,0,25.0,75.0
+Sierra Leone,Zambia,4,1,3,0,25.0,75.0
+Kuwait,Maldives,4,4,0,0,100.0,0.0
+Kuwait,Saudi Arabia,4,3,1,0,75.0,25.0
+Japan,Thailand,4,3,1,0,75.0,25.0
+Ireland,Italy,4,3,1,0,75.0,25.0
+Canada,Netherlands,4,1,3,0,25.0,75.0
+Kenya,Nepal,4,1,3,0,25.0,75.0
+Italy,Jersey,4,1,3,0,25.0,75.0
+Cook Islands,Fiji,4,1,3,0,25.0,75.0
+Luxembourg,Romania,4,1,3,0,25.0,75.0
+Mexico,Panama,4,0,3,1,0.0,75.0
+Kuwait,Nepal,4,1,3,0,25.0,75.0
+Malaysia,Maldives,4,3,0,1,75.0,0.0
+Kuwait,Oman,4,1,3,0,25.0,75.0
+Cook Islands,Japan,4,1,3,0,25.0,75.0
+Cook Islands,Samoa,4,3,1,0,75.0,25.0
+Kenya,Zimbabwe,4,0,4,0,0.0,100.0
+Estonia,Switzerland,4,0,4,0,0.0,100.0
+Kenya,Netherlands,4,2,2,0,50.0,50.0
+Bahrain,Tanzania,4,2,2,0,50.0,50.0
+Fiji,Samoa,4,2,2,0,50.0,50.0
+Germany,Jersey,4,1,3,0,25.0,75.0
+Austria,Switzerland,4,3,1,0,75.0,25.0
+Bahamas,Canada,4,0,4,0,0.0,100.0
+Malaysia,United Arab Emirates,4,0,4,0,0.0,100.0
+Canada,Kenya,4,1,3,0,25.0,75.0
+Canada,Ireland,4,2,2,0,50.0,50.0
+Brazil,Panama,4,3,1,0,75.0,25.0
+Maldives,Saudi Arabia,4,0,4,0,0.0,100.0
+Hong Kong,Ireland,4,2,2,0,50.0,50.0
+Hong Kong,Japan,4,4,0,0,100.0,0.0
+Estonia,Malta,4,2,2,0,50.0,50.0
+Bangladesh,England,4,3,1,0,75.0,25.0
+Lesotho,Mozambique,4,1,3,0,25.0,75.0
+Philippines,Vanuatu,4,2,2,0,50.0,50.0
+Portugal,Spain,4,1,3,0,25.0,75.0
+Belgium,Portugal,4,1,3,0,25.0,75.0
+Netherlands,Sri Lanka,4,0,4,0,0.0,100.0
+Netherlands,United States of America,4,3,1,0,75.0,25.0
+Nepal,West Indies,4,2,2,0,50.0,50.0
+New Zealand,United Arab Emirates,4,3,1,0,75.0,25.0
+Myanmar,Timor-Leste,4,4,0,0,100.0,0.0
+New Zealand,Scotland,4,4,0,0,100.0,0.0
+Denmark,Sweden,4,2,2,0,50.0,50.0
+Denmark,Italy,4,1,3,0,25.0,75.0
+Nigeria,Zambia,4,4,0,0,100.0,0.0
+Pakistan,Scotland,4,4,0,0,100.0,0.0
+Bulgaria,Cyprus,4,0,4,0,0.0,100.0
+Romania,Serbia,4,4,0,0,100.0,0.0
+Qatar,Singapore,4,3,1,0,75.0,25.0
+Ireland,Sri Lanka,4,0,4,0,0.0,100.0
+Hungary,Malta,4,3,1,0,75.0,25.0
+Belgium,France,4,2,1,1,50.0,25.0
+Nepal,Qatar,4,3,1,0,75.0,25.0
+Belgium,Hungary,4,4,0,0,100.0,0.0
+Denmark,Norway,4,3,1,0,75.0,25.0
+Indonesia,Timor-Leste,4,4,0,0,100.0,0.0
+Bahamas,Panama,4,2,2,0,50.0,50.0
+Australia,Scotland,4,4,0,0,100.0,0.0
+Australia,Zimbabwe,4,2,2,0,50.0,50.0
+United Arab Emirates,United States of America,4,2,1,1,50.0,25.0
+Pakistan,United Arab Emirates,4,4,0,0,100.0,0.0
+Argentina,Cayman Islands,4,0,4,0,0.0,100.0
+Argentina,Bermuda,4,0,4,0,0.0,100.0
+Australia,Ireland,3,3,0,0,100.0,0.0
+Tanzania,Zimbabwe,3,0,3,0,0.0,100.0
+Papua New Guinea,Philippines,3,2,0,1,66.67,0.0
+Papua New Guinea,United Arab Emirates,3,0,3,0,0.0,100.0
+Saudi Arabia,Singapore,3,3,0,0,100.0,0.0
+Germany,Malawi,3,2,1,0,66.67,33.33
+Germany,Sweden,3,3,0,0,100.0,0.0
+Austria,Malta,3,3,0,0,100.0,0.0
+Bahrain,Canada,3,1,2,0,33.33,66.67
+Singapore,Zimbabwe,3,1,2,0,33.33,66.67
+Saudi Arabia,United Arab Emirates,3,1,2,0,33.33,66.67
+Ireland,Nepal,3,3,0,0,100.0,0.0
+Hungary,Luxembourg,3,2,1,0,66.67,33.33
+Ireland,Papua New Guinea,3,1,2,0,33.33,66.67
+ICC World XI,Pakistan,3,1,2,0,33.33,66.67
+Denmark,Guernsey,3,0,2,1,0.0,66.67
+Kenya,Sierra Leone,3,3,0,0,100.0,0.0
+Japan,Vanuatu,3,2,1,0,66.67,33.33
+Japan,Papua New Guinea,3,1,2,0,33.33,66.67
+Cyprus,Serbia,3,2,1,0,66.67,33.33
+Cyprus,Isle of Man,3,0,3,0,0.0,100.0
+Cayman Islands,Mexico,3,3,0,0,100.0,0.0
+Cayman Islands,Panama,3,3,0,0,100.0,0.0
+Cayman Islands,Suriname,3,2,1,0,66.67,33.33
+Canada,Nepal,3,2,1,0,66.67,33.33
+Japan,South Korea,3,3,0,0,100.0,0.0
+Kenya,Namibia,3,0,3,0,0.0,100.0
+Kenya,Malawi,3,1,1,1,33.33,33.33
+Italy,Scotland,3,1,2,0,33.33,66.67
+Maldives,Qatar,3,0,3,0,0.0,100.0
+Luxembourg,Malta,3,1,2,0,33.33,66.67
+Mexico,Suriname,3,2,1,0,66.67,33.33
+China,Malaysia,3,0,3,0,0.0,100.0
+Cayman Islands,United States of America,3,0,3,0,0.0,100.0
+China,Hong Kong,3,0,3,0,0.0,100.0
+Bulgaria,Turkey,3,2,1,0,66.67,33.33
+Malawi,Tanzania,3,0,3,0,0.0,100.0
+Malawi,Seychelles,3,2,0,1,66.67,0.0
+Kenya,Seychelles,3,3,0,0,100.0,0.0
+Croatia,Serbia,3,2,1,0,66.67,33.33
+Hungary,Slovenia,3,3,0,0,100.0,0.0
+Guernsey,Norway,3,2,1,0,66.67,33.33
+Estonia,Finland,3,2,1,0,66.67,33.33
+Hong Kong,Netherlands,3,1,2,0,33.33,66.67
+Hong Kong,Nigeria,3,3,0,0,100.0,0.0
+Namibia,South Africa,3,2,1,0,66.67,33.33
+Namibia,United States of America,3,0,3,0,0.0,100.0
+Namibia,Papua New Guinea,3,1,2,0,33.33,66.67
+Namibia,Tanzania,3,3,0,0,100.0,0.0
+Namibia,United Arab Emirates,3,0,3,0,0.0,100.0
+Maldives,Singapore,3,0,3,0,0.0,100.0
+Cameroon,Sierra Leone,3,1,2,0,33.33,66.67
+Canada,Namibia,3,0,3,0,0.0,100.0
+Cameroon,Tanzania,3,0,3,0,0.0,100.0
+Nepal,United States of America,3,2,0,1,66.67,0.0
+Netherlands,Papua New Guinea,3,2,1,0,66.67,33.33
+Netherlands,South Africa,3,1,2,0,33.33,66.67
+Botswana,Tanzania,3,0,3,0,0.0,100.0
+Bulgaria,Malta,3,0,3,0,0.0,100.0
+Bulgaria,Czech Republic,3,0,3,0,0.0,100.0
+Bulgaria,Luxembourg,3,1,2,0,33.33,66.67
+Bhutan,Indonesia,3,2,1,0,66.67,33.33
+Nigeria,United Arab Emirates,3,0,3,0,0.0,100.0
+Nepal,Scotland,3,2,1,0,66.67,33.33
+Nepal,Singapore,3,2,1,0,66.67,33.33
+Oman,United States of America,3,0,3,0,0.0,100.0
+Netherlands,New Zealand,3,0,3,0,0.0,100.0
+Netherlands,Pakistan,3,0,3,0,0.0,100.0
+Bhutan,Saudi Arabia,3,0,3,0,0.0,100.0
+Bhutan,Malaysia,3,0,3,0,0.0,100.0
+Bangladesh,United States of America,3,1,2,0,33.33,66.67
+Romania,Switzerland,3,1,2,0,33.33,66.67
+Papua New Guinea,Scotland,3,0,3,0,0.0,100.0
+Papua New Guinea,Singapore,3,2,1,0,66.67,33.33
+Portugal,Sweden,3,2,0,1,66.67,0.0
+Belgium,Romania,3,2,1,0,66.67,33.33
+Belize,Bermuda,3,0,3,0,0.0,100.0
+Oman,Saudi Arabia,3,2,1,0,66.67,33.33
+Hong Kong,Papua New Guinea,3,1,2,0,33.33,66.67
+France,Romania,3,2,1,0,66.67,33.33
+Gibraltar,Romania,3,1,2,0,33.33,66.67
+Gambia,Mozambique,3,0,3,0,0.0,100.0
+France,Switzerland,3,1,2,0,33.33,66.67
+France,Turkey,3,3,0,0,100.0,0.0
+Ghana,Malawi,3,2,1,0,66.67,33.33
+Argentina,Suriname,3,3,0,0,100.0,0.0
+Austria,France,3,2,1,0,66.67,33.33
+Argentina,Bahamas,3,1,2,0,33.33,66.67
+Serbia,Turkey,2,2,0,0,100.0,0.0
+Indonesia,Uzbekistan,2,2,0,0,100.0,0.0
+Eswatini,Lesotho,2,1,1,0,50.0,50.0
+Gibraltar,Turkey,2,2,0,0,100.0,0.0
+Jersey,Spain,2,0,2,0,0.0,100.0
+Estonia,Gibraltar,2,1,1,0,50.0,50.0
+Ghana,Tanzania,2,0,2,0,0.0,100.0
+Sierra Leone,Tanzania,2,0,2,0,0.0,100.0
+Gibraltar,Hungary,2,1,1,0,50.0,50.0
+Kenya,Mali,2,2,0,0,100.0,0.0
+Qatar,Thailand,2,2,0,0,100.0,0.0
+Germany,Tanzania,2,1,1,0,50.0,50.0
+Ireland,Jersey,2,2,0,0,100.0,0.0
+Estonia,Isle of Man,2,0,2,0,0.0,100.0
+Estonia,Norway,2,0,2,0,0.0,100.0
+Isle of Man,Italy,2,0,2,0,0.0,100.0
+Norway,Spain,2,0,2,0,0.0,100.0
+Italy,Spain,2,1,1,0,50.0,50.0
+England,Netherlands,2,0,2,0,0.0,100.0
+England,Scotland,2,1,0,1,50.0,0.0
+Isle of Man,Luxembourg,2,2,0,0,100.0,0.0
+France,Sweden,2,1,1,0,50.0,50.0
+Finland,Portugal,2,0,2,0,0.0,100.0
+Finland,Spain,2,0,2,0,0.0,100.0
+France,Germany,2,0,2,0,0.0,100.0
+Hong Kong,Maldives,2,1,0,1,50.0,0.0
+Jersey,Switzerland,2,2,0,0,100.0,0.0
+Guernsey,Malta,2,2,0,0,100.0,0.0
+Papua New Guinea,Samoa,2,1,1,0,50.0,50.0
+Indonesia,Singapore,2,0,2,0,0.0,100.0
+Finland,Germany,2,0,2,0,0.0,100.0
+Canada,Panama,2,2,0,0,100.0,0.0
+Romania,Turkey,2,2,0,0,100.0,0.0
+Rwanda,Seychelles,2,2,0,0,100.0,0.0
+Guernsey,Slovenia,2,2,0,0,100.0,0.0
+Gibraltar,Luxembourg,2,1,1,0,50.0,50.0
+Gibraltar,Norway,2,0,2,0,0.0,100.0
+Ghana,Mozambique,2,1,1,0,50.0,50.0
+Bangladesh,Nepal,2,2,0,0,100.0,0.0
+Bangladesh,Oman,2,2,0,0,100.0,0.0
+Bahrain,Uganda,2,1,1,0,50.0,50.0
+Guernsey,Spain,2,1,1,0,50.0,50.0
+Bangladesh,Hong Kong,2,1,1,0,50.0,50.0
+Ghana,Seychelles,2,2,0,0,100.0,0.0
+Jersey,Scotland,2,1,1,0,50.0,50.0
+Austria,Israel,2,2,0,0,100.0,0.0
+India,United Arab Emirates,2,2,0,0,100.0,0.0
+Ghana,Kenya,2,0,2,0,0.0,100.0
+Hong Kong,Samoa,2,2,0,0,100.0,0.0
+Hong Kong,Saudi Arabia,2,0,2,0,0.0,100.0
+India,United States of America,2,2,0,0,100.0,0.0
+Czech Republic,Norway,2,0,2,0,0.0,100.0
+India,Namibia,2,2,0,0,100.0,0.0
+Isle of Man,Turkey,2,2,0,0,100.0,0.0
+Hong Kong,Namibia,2,0,2,0,0.0,100.0
+Hong Kong,Pakistan,2,0,2,0,0.0,100.0
+Guernsey,Switzerland,2,0,0,2,0.0,0.0
+India,Netherlands,2,2,0,0,100.0,0.0
+Israel,Portugal,2,1,1,0,50.0,50.0
+Hong Kong,Uganda,2,0,2,0,0.0,100.0
+Ivory Coast,Sierra Leone,2,0,2,0,0.0,100.0
+Hungary,Israel,2,1,1,0,50.0,50.0
+Israel,Romania,2,0,2,0,0.0,100.0
+Czech Republic,Estonia,2,1,1,0,50.0,50.0
+Croatia,Switzerland,2,1,1,0,50.0,50.0
+Austria,Cyprus,2,1,1,0,50.0,50.0
+Ireland,United States of America,2,1,1,0,50.0,50.0
+Cook Islands,Thailand,2,1,1,0,50.0,50.0
+Czech Republic,Greece,2,2,0,0,100.0,0.0
+Ireland,Namibia,2,1,1,0,50.0,50.0
+Costa Rica,Turks and Caicos Island,2,1,1,0,50.0,50.0
+Guernsey,Italy,2,0,2,0,0.0,100.0
+Japan,Singapore,2,0,2,0,0.0,100.0
+Gibraltar,Spain,2,0,2,0,0.0,100.0
+Croatia,Hungary,2,0,2,0,0.0,100.0
+Jersey,Norway,2,2,0,0,100.0,0.0
+Japan,Nepal,2,0,1,1,0.0,50.0
+Japan,Samoa,2,2,0,0,100.0,0.0
+Kuwait,Singapore,2,1,1,0,50.0,50.0
+Kuwait,Vanuatu,2,2,0,0,100.0,0.0
+Lesotho,Mali,2,2,0,0,100.0,0.0
+Kuwait,Mongolia,2,2,0,0,100.0,0.0
+Kuwait,Myanmar,2,2,0,0,100.0,0.0
+Kenya,Scotland,2,1,1,0,50.0,50.0
+Malaysia,Myanmar,2,2,0,0,100.0,0.0
+Malaysia,Netherlands,2,0,1,1,0.0,50.0
+Malaysia,Oman,2,1,1,0,50.0,50.0
+Malawi,Uganda,2,0,2,0,0.0,100.0
+Malawi,Zambia,2,1,1,0,50.0,50.0
+Luxembourg,Serbia,2,2,0,0,100.0,0.0
+Cambodia,United Arab Emirates,2,0,2,0,0.0,100.0
+China,Japan,2,0,2,0,0.0,100.0
+Canada,Saudi Arabia,2,2,0,0,100.0,0.0
+Canada,United Arab Emirates,2,0,2,0,0.0,100.0
+Lesotho,Rwanda,2,0,1,1,0.0,50.0
+Lesotho,Uganda,2,0,2,0,0.0,100.0
+Mongolia,Myanmar,2,0,2,0,0.0,100.0
+Maldives,Nepal,2,0,2,0,0.0,100.0
+Brazil,Costa Rica,2,2,0,0,100.0,0.0
+Botswana,Mali,2,2,0,0,100.0,0.0
+Botswana,Mozambique,2,2,0,0,100.0,0.0
+Cameroon,Kenya,2,0,2,0,0.0,100.0
+Cameroon,Mali,2,2,0,0,100.0,0.0
+Cameroon,Mozambique,2,0,2,0,0.0,100.0
+Cambodia,Saudi Arabia,2,0,2,0,0.0,100.0
+Mali,Rwanda,2,0,2,0,0.0,100.0
+Malaysia,Samoa,2,2,0,0,100.0,0.0
+Namibia,Sri Lanka,2,1,1,0,50.0,50.0
+Namibia,Pakistan,2,0,2,0,0.0,100.0
+Myanmar,Thailand,2,0,2,0,0.0,100.0
+Bulgaria,Guernsey,2,0,2,0,0.0,100.0
+Bulgaria,Finland,2,0,2,0,0.0,100.0
+Namibia,Nepal,2,1,1,0,50.0,50.0
+Mozambique,Nigeria,2,0,2,0,0.0,100.0
+Mozambique,Tanzania,2,0,2,0,0.0,100.0
+Mozambique,Uganda,2,0,2,0,0.0,100.0
+Belgium,Germany,2,0,2,0,0.0,100.0
+Belgium,Gibraltar,2,2,0,0,100.0,0.0
+Botswana,Cameroon,2,2,0,0,100.0,0.0
+Botswana,Ivory Coast,2,2,0,0,100.0,0.0
+Bhutan,Qatar,2,0,2,0,0.0,100.0
+Bermuda,Scotland,2,0,2,0,0.0,100.0
+Nepal,Zimbabwe,2,0,2,0,0.0,100.0
+Oman,Singapore,2,2,0,0,100.0,0.0
+Oman,Qatar,2,2,0,0,100.0,0.0
+Nigeria,Zimbabwe,2,0,2,0,0.0,100.0
+Bahrain,Japan,2,0,1,1,0.0,50.0
+Bahrain,Kenya,2,1,1,0,50.0,50.0
+Belize,Brazil,2,2,0,0,100.0,0.0
+Belize,Panama,2,2,0,0,100.0,0.0
+Bermuda,Brazil,2,2,0,0,100.0,0.0
+Belgium,Luxembourg,2,2,0,0,100.0,0.0
+Belgium,Serbia,2,2,0,0,100.0,0.0
+Belgium,Switzerland,2,2,0,0,100.0,0.0
+Papua New Guinea,Uganda,2,1,1,0,50.0,50.0
+Pakistan,United States of America,2,1,0,1,50.0,0.0
+Uganda,Zimbabwe,2,1,1,0,50.0,50.0
+Uganda,United Arab Emirates,2,2,0,0,100.0,0.0
+Argentina,Panama,2,1,1,0,50.0,50.0
+Austria,Guernsey,2,1,1,0,50.0,50.0
+Argentina,Belize,2,2,0,0,100.0,0.0
+Scotland,West Indies,2,1,1,0,50.0,50.0
+Serbia,Slovenia,2,2,0,0,100.0,0.0
+Rwanda,Zimbabwe,2,0,2,0,0.0,100.0
+Samoa,Singapore,2,0,2,0,0.0,100.0
+Sri Lanka,United Arab Emirates,2,2,0,0,100.0,0.0
+Sierra Leone,Uganda,2,0,2,0,0.0,100.0
+Australia,Oman,2,2,0,0,100.0,0.0
+Slovenia,Sweden,2,0,2,0,0.0,100.0
+Bahamas,United States of America,2,0,2,0,0.0,100.0
+Bahrain,Cambodia,2,2,0,0,100.0,0.0
+Bahrain,Germany,2,2,0,0,100.0,0.0
+Bahamas,Belize,2,2,0,0,100.0,0.0
+Bahamas,Brazil,2,2,0,0,100.0,0.0
+Eswatini,Nigeria,2,0,2,0,0.0,100.0
+Eswatini,Sierra Leone,2,0,2,0,0.0,100.0
+Eswatini,St Helena,2,2,0,0,100.0,0.0
+Eswatini,Tanzania,2,0,2,0,0.0,100.0
+Fiji,South Korea,2,0,2,0,0.0,100.0
+Czech Republic,Switzerland,1,1,0,0,100.0,0.0
+Cyprus,Turkey,1,1,0,0,100.0,0.0
+Czech Republic,Denmark,1,0,1,0,0.0,100.0
+Czech Republic,France,1,0,1,0,0.0,100.0
+Czech Republic,Germany,1,0,1,0,0.0,100.0
+Czech Republic,Gibraltar,1,1,0,0,100.0,0.0
+Estonia,Turkey,1,1,0,0,100.0,0.0
+Eswatini,Gambia,1,1,0,0,100.0,0.0
+Eswatini,Ghana,1,0,1,0,0.0,100.0
+Eswatini,Ivory Coast,1,1,0,0,100.0,0.0
+Eswatini,Malawi,1,0,1,0,0.0,100.0
+Estonia,Guernsey,1,0,1,0,0.0,100.0
+Estonia,Hungary,1,0,1,0,0.0,100.0
+Estonia,Serbia,1,1,0,0,100.0,0.0
+England,Oman,1,1,0,0,100.0,0.0
+Hong Kong,Jersey,1,1,0,0,100.0,0.0
+Guernsey,Luxembourg,1,1,0,0,100.0,0.0
+Guernsey,Netherlands,1,0,1,0,0.0,100.0
+Guernsey,Papua New Guinea,1,0,1,0,0.0,100.0
+Guernsey,Sweden,1,1,0,0,100.0,0.0
+India,Japan,1,1,0,0,100.0,0.0
+India,Nepal,1,1,0,0,100.0,0.0
+India,Oman,1,1,0,0,100.0,0.0
+India,Scotland,1,1,0,0,100.0,0.0
+Hungary,Sweden,1,0,1,0,0.0,100.0
+Hungary,Switzerland,1,0,1,0,0.0,100.0
+Croatia,Italy,1,0,1,0,0.0,100.0
+Croatia,Jersey,1,0,1,0,0.0,100.0
+Cook Islands,South Korea,1,1,0,0,100.0,0.0
+Costa Rica,Panama,1,0,1,0,0.0,100.0
+Croatia,Finland,1,0,1,0,0.0,100.0
+Denmark,Portugal,1,1,0,0,100.0,0.0
+Denmark,Romania,1,1,0,0,100.0,0.0
+Denmark,Scotland,1,0,1,0,0.0,100.0
+Denmark,Spain,1,1,0,0,100.0,0.0
+Denmark,Estonia,1,1,0,0,100.0,0.0
+Denmark,Gibraltar,1,1,0,0,100.0,0.0
+Denmark,Greece,1,1,0,0,100.0,0.0
+Denmark,Hungary,1,1,0,0,100.0,0.0
+Denmark,Ireland,1,0,1,0,0.0,100.0
+Czech Republic,Israel,1,0,1,0,0.0,100.0
+Czech Republic,Malta,1,0,1,0,0.0,100.0
+Hungary,Turkey,1,1,0,0,100.0,0.0
+ICC World XI,West Indies,1,0,1,0,0.0,100.0
+Hong Kong,Zimbabwe,1,0,1,0,0.0,100.0
+Hungary,Norway,1,0,1,0,0.0,100.0
+Hungary,Portugal,1,0,1,0,0.0,100.0
+Ireland,Nigeria,1,1,0,0,100.0,0.0
+Indonesia,Vanuatu,1,0,1,0,0.0,100.0
+Iran,Kuwait,1,0,1,0,0.0,100.0
+Indonesia,Maldives,1,0,1,0,0.0,100.0
+Indonesia,Papua New Guinea,1,0,1,0,0.0,100.0
+Indonesia,Samoa,1,0,1,0,0.0,100.0
+Indonesia,Saudi Arabia,1,0,1,0,0.0,100.0
+Ivory Coast,Kenya,1,0,1,0,0.0,100.0
+Ivory Coast,Mali,1,0,1,0,0.0,100.0
+Ivory Coast,Nigeria,1,0,1,0,0.0,100.0
+Ivory Coast,Rwanda,1,0,1,0,0.0,100.0
+Ivory Coast,St Helena,1,0,1,0,0.0,100.0
+Japan,Kuwait,1,1,0,0,100.0,0.0
+Japan,Maldives,1,1,0,0,100.0,0.0
+Italy,Nepal,1,1,0,0,100.0,0.0
+Italy,Netherlands,1,0,1,0,0.0,100.0
+Italy,Romania,1,1,0,0,100.0,0.0
+Italy,Sweden,1,1,0,0,100.0,0.0
+Italy,Turkey,1,1,0,0,100.0,0.0
+Italy,West Indies,1,0,1,0,0.0,100.0
+Israel,Luxembourg,1,1,0,0,100.0,0.0
+Israel,Malta,1,0,1,0,0.0,100.0
+Israel,Spain,1,0,1,0,0.0,100.0
+Israel,Turkey,1,0,1,0,0.0,100.0
+Italy,Luxembourg,1,1,0,0,100.0,0.0
+Isle of Man,Israel,1,1,0,0,100.0,0.0
+Isle of Man,Portugal,1,0,1,0,0.0,100.0
+Isle of Man,Romania,1,1,0,0,100.0,0.0
+Isle of Man,Serbia,1,1,0,0,100.0,0.0
+Jersey,United States of America,1,0,1,0,0.0,100.0
+Jersey,Zimbabwe,1,0,1,0,0.0,100.0
+Kenya,Lesotho,1,1,0,0,100.0,0.0
+Kenya,Mozambique,1,1,0,0,100.0,0.0
+Jersey,Oman,1,1,0,0,100.0,0.0
+Jersey,Serbia,1,1,0,0,100.0,0.0
+Jersey,Singapore,1,1,0,0,100.0,0.0
+Jersey,Uganda,1,0,1,0,0.0,100.0
+Jersey,United Arab Emirates,1,1,0,0,100.0,0.0
+Japan,United Arab Emirates,1,0,1,0,0.0,100.0
+Canada,New Zealand,1,0,1,0,0.0,100.0
+Canada,Nigeria,1,1,0,0,100.0,0.0
+Canada,Pakistan,1,0,1,0,0.0,100.0
+Canada,Philippines,1,1,0,0,100.0,0.0
+Cyprus,Greece,1,1,0,0,100.0,0.0
+Cyprus,Jersey,1,0,1,0,0.0,100.0
+Cyprus,Malta,1,1,0,0,100.0,0.0
+Cyprus,Romania,1,1,0,0,100.0,0.0
+Cyprus,Spain,1,0,1,0,0.0,100.0
+Cyprus,Switzerland,1,0,1,0,0.0,100.0
+Croatia,Sweden,1,0,1,0,0.0,100.0
+Croatia,Turkey,1,0,1,0,0.0,100.0
+Cyprus,Czech Republic,1,0,1,0,0.0,100.0
+Cyprus,Denmark,1,0,1,0,0.0,100.0
+Cyprus,France,1,0,1,0,0.0,100.0
+Croatia,France,1,0,1,0,0.0,100.0
+Croatia,Germany,1,0,1,0,0.0,100.0
+Gambia,Sierra Leone,1,0,1,0,0.0,100.0
+Seychelles,St Helena,1,1,0,0,100.0,0.0
+Jersey,Netherlands,1,0,1,0,0.0,100.0
+Jersey,Nigeria,1,1,0,0,100.0,0.0
+Seychelles,Swaziland,1,1,0,0,100.0,0.0
+Seychelles,Tanzania,1,0,1,0,0.0,100.0
+Japan,Oman,1,0,1,0,0.0,100.0
+Japan,Qatar,1,0,1,0,0.0,100.0
+Seychelles,Uganda,1,0,1,0,0.0,100.0
+Japan,Saudi Arabia,1,0,1,0,0.0,100.0
+Seychelles,Zimbabwe,1,0,1,0,0.0,100.0
+Kuwait,Tanzania,1,1,0,0,100.0,0.0
+Kuwait,Thailand,1,1,0,0,100.0,0.0
+Sierra Leone,St Helena,1,1,0,0,100.0,0.0
+Lesotho,Malawi,1,0,1,0,0.0,100.0
+Scotland,Singapore,1,0,1,0,0.0,100.0
+Scotland,South Africa,1,0,1,0,0.0,100.0
+Uganda,Zambia,1,1,0,0,100.0,0.0
+Kenya,Singapore,1,1,0,0,100.0,0.0
+Kenya,Sri Lanka,1,0,1,0,0.0,100.0
+Kenya,St Helena,1,0,0,1,0.0,0.0
+Kenya,United Arab Emirates,1,0,1,0,0.0,100.0
+Kenya,New Zealand,1,0,1,0,0.0,100.0
+Kenya,Pakistan,1,0,1,0,0.0,100.0
+Kenya,Papua New Guinea,1,0,1,0,0.0,100.0
+Bahrain,Myanmar,1,1,0,0,100.0,0.0
+Malaysia,Mongolia,1,1,0,0,100.0,0.0
+Belgium,Denmark,1,1,0,0,100.0,0.0
+Norway,Slovenia,1,1,0,0,100.0,0.0
+Norway,Switzerland,1,1,0,0,100.0,0.0
+Malaysia,Philippines,1,1,0,0,100.0,0.0
+Malawi,St Helena,1,1,0,0,100.0,0.0
+Malawi,Swaziland,1,1,0,0,100.0,0.0
+Nigeria,Oman,1,0,1,0,0.0,100.0
+Nigeria,St Helena,1,1,0,0,100.0,0.0
+Qatar,Samoa,1,1,0,0,100.0,0.0
+Luxembourg,Slovenia,1,1,0,0,100.0,0.0
+Luxembourg,Spain,1,0,1,0,0.0,100.0
+Austria,Croatia,1,1,0,0,100.0,0.0
+Cameroon,Gambia,1,0,1,0,0.0,100.0
+Cameroon,Ghana,1,0,1,0,0.0,100.0
+Cameroon,Ivory Coast,1,1,0,0,100.0,0.0
+Bulgaria,Spain,1,0,1,0,0.0,100.0
+Bulgaria,Switzerland,1,0,1,0,0.0,100.0
+Cambodia,China,1,1,0,0,100.0,0.0
+Cambodia,Kuwait,1,0,1,0,0.0,100.0
+Cambodia,Myanmar,1,1,0,0,100.0,0.0
+Cambodia,Oman,1,0,1,0,0.0,100.0
+China,Saudi Arabia,1,0,1,0,0.0,100.0
+China,Singapore,1,0,1,0,0.0,100.0
+China,Thailand,1,0,1,0,0.0,100.0
+Cook Islands,Indonesia,1,1,0,0,100.0,0.0
+Cook Islands,Papua New Guinea,1,0,1,0,0.0,100.0
+Chile,Mexico,1,0,1,0,0.0,100.0
+Papua New Guinea,West Indies,1,0,1,0,0.0,100.0
+China,Maldives,1,0,1,0,0.0,100.0
+China,Myanmar,1,1,0,0,100.0,0.0
+China,Nepal,1,0,1,0,0.0,100.0
+Papua New Guinea,Zimbabwe,1,0,1,0,0.0,100.0
+Canada,Scotland,1,0,1,0,0.0,100.0
+Canada,South Africa,1,0,1,0,0.0,100.0
+Philippines,Samoa,1,0,1,0,0.0,100.0
+Luxembourg,Turkey,1,1,0,0,100.0,0.0
+Malawi,Mali,1,1,0,0,100.0,0.0
+Malawi,Namibia,1,0,1,0,0.0,100.0
+Malawi,Nigeria,1,0,1,0,0.0,100.0
+Lesotho,Nigeria,1,0,1,0,0.0,100.0
+Philippines,Singapore,1,1,0,0,100.0,0.0
+Lesotho,Seychelles,1,0,1,0,0.0,100.0
+Lesotho,St Helena,1,0,1,0,0.0,100.0
+Philippines,Thailand,1,1,0,0,100.0,0.0
+Lesotho,Zambia,1,0,1,0,0.0,100.0
+Mexico,Peru,1,1,0,0,100.0,0.0
+Mexico,Turks and Caicos Island,1,1,0,0,100.0,0.0
+Portugal,Romania,1,0,1,0,0.0,100.0
+Mongolia,Nepal,1,0,1,0,0.0,100.0
+Mongolia,Qatar,1,0,0,1,0.0,0.0
+Mongolia,Singapore,1,0,1,0,0.0,100.0
+Mali,Seychelles,1,0,0,1,0.0,0.0
+Mali,Sierra Leone,1,0,1,0,0.0,100.0
+Mali,Tanzania,1,0,1,0,0.0,100.0
+Malta,Slovenia,1,1,0,0,100.0,0.0
+Malta,Sweden,1,1,0,0,100.0,0.0
+Maldives,Myanmar,1,1,0,0,100.0,0.0
+Papua New Guinea,South Korea,1,1,0,0,100.0,0.0
+Maldives,Oman,1,0,1,0,0.0,100.0
+Brazil,Cayman Islands,1,0,1,0,0.0,100.0
+Samoa,United Arab Emirates,1,0,1,0,0.0,100.0
+Botswana,Malawi,1,0,1,0,0.0,100.0
+Romania,Sweden,1,0,1,0,0.0,100.0
+Rwanda,St Helena,1,1,0,0,100.0,0.0
+Botswana,Seychelles,1,0,0,1,0.0,0.0
+Canada,Germany,1,1,0,0,100.0,0.0
+Canada,Hong Kong,1,0,1,0,0.0,100.0
+Canada,Jersey,1,1,0,0,100.0,0.0
+Rwanda,Swaziland,1,1,0,0,100.0,0.0
+Cameroon,Lesotho,1,1,0,0,100.0,0.0
+Cameroon,Malawi,1,0,1,0,0.0,100.0
+Bangladesh,Kenya,1,1,0,0,100.0,0.0
+Bangladesh,Malaysia,1,1,0,0,100.0,0.0
+Cameroon,Nigeria,1,0,1,0,0.0,100.0
+Cameroon,Rwanda,1,0,1,0,0.0,100.0
+Cambodia,Qatar,1,0,1,0,0.0,100.0
+Bahrain,Vanuatu,1,1,0,0,100.0,0.0
+Cambodia,Singapore,1,1,0,0,100.0,0.0
+Cambodia,Thailand,1,0,1,0,0.0,100.0
+Bahrain,Maldives,1,1,0,0,100.0,0.0
+Bahrain,Mongolia,1,1,0,0,100.0,0.0
+Malaysia,Tanzania,1,1,0,0,100.0,0.0
+Maldives,Mongolia,1,1,0,0,100.0,0.0
+Germany,United Arab Emirates,1,0,1,0,0.0,100.0
+Ghana,Lesotho,1,1,0,0,100.0,0.0
+Namibia,Rwanda,1,1,0,0,100.0,0.0
+Namibia,Singapore,1,1,0,0,100.0,0.0
+Mozambique,Zimbabwe,1,0,1,0,0.0,100.0
+Myanmar,Qatar,1,0,1,0,0.0,100.0
+Myanmar,Singapore,1,0,1,0,0.0,100.0
+Ghana,Mali,1,1,0,0,100.0,0.0
+Bhutan,Cambodia,1,0,1,0,0.0,100.0
+Bhutan,China,1,1,0,0,100.0,0.0
+Bhutan,Japan,1,0,1,0,0.0,100.0
+Bermuda,Kenya,1,0,1,0,0.0,100.0
+Bermuda,Mexico,1,1,0,0,100.0,0.0
+Bermuda,Namibia,1,0,1,0,0.0,100.0
+Bermuda,Netherlands,1,0,1,0,0.0,100.0
+Bermuda,Papua New Guinea,1,0,1,0,0.0,100.0
+Germany,Israel,1,1,0,0,100.0,0.0
+Bulgaria,Hungary,1,0,1,0,0.0,100.0
+Bulgaria,Isle of Man,1,0,1,0,0.0,100.0
+Bulgaria,Slovenia,1,1,0,0,100.0,0.0
+Brazil,Suriname,1,1,0,0,100.0,0.0
+Bulgaria,Croatia,1,1,0,0,100.0,0.0
+Bulgaria,Estonia,1,0,1,0,0.0,100.0
+Germany,Philippines,1,1,0,0,100.0,0.0
+Bulgaria,Greece,1,0,0,1,0.0,0.0
+Botswana,St Helena,1,1,0,0,100.0,0.0
+Botswana,Zimbabwe,1,0,1,0,0.0,100.0
+Germany,Portugal,1,0,1,0,0.0,100.0
+Namibia,New Zealand,1,0,1,0,0.0,100.0
+Mongolia,Thailand,1,0,1,0,0.0,100.0
+Germany,Scotland,1,0,1,0,0.0,100.0
+Mozambique,Rwanda,1,1,0,0,100.0,0.0
+Mozambique,Seychelles,1,1,0,0,100.0,0.0
+Mozambique,Sierra Leone,1,0,1,0,0.0,100.0
+Gambia,Tanzania,1,0,1,0,0.0,100.0
+Gambia,Uganda,1,0,1,0,0.0,100.0
+Mozambique,Zambia,1,1,0,0,100.0,0.0
+New Zealand,Papua New Guinea,1,1,0,0,100.0,0.0
+New Zealand,Uganda,1,1,0,0,100.0,0.0
+Netherlands,Singapore,1,1,0,0,100.0,0.0
+Netherlands,Uganda,1,1,0,0,100.0,0.0
+Nepal,Thailand,1,1,0,0,100.0,0.0
+Gambia,Zambia,1,0,1,0,0.0,100.0
+Gambia,Zimbabwe,1,0,1,0,0.0,100.0
+Bangladesh,Papua New Guinea,1,1,0,0,100.0,0.0
+Bangladesh,Scotland,1,0,1,0,0.0,100.0
+Bhutan,United Arab Emirates,1,0,1,0,0.0,100.0
+Germany,Gibraltar,1,1,0,0,100.0,0.0
+Botswana,Eswatini,1,1,0,0,100.0,0.0
+Botswana,Ghana,1,1,0,0,100.0,0.0
+Germany,Greece,1,1,0,0,100.0,0.0
+Bhutan,Kuwait,1,0,1,0,0.0,100.0
+Bhutan,Mongolia,1,1,0,0,100.0,0.0
+Bhutan,Nepal,1,0,1,0,0.0,100.0
+Germany,Ireland,1,0,1,0,0.0,100.0
+Gambia,Ghana,1,0,1,0,0.0,100.0
+Bermuda,Singapore,1,0,1,0,0.0,100.0
+Bermuda,Suriname,1,1,0,0,100.0,0.0
+Gambia,Kenya,1,0,1,0,0.0,100.0
+Nepal,Philippines,1,1,0,0,100.0,0.0
+Nepal,Samoa,1,1,0,0,100.0,0.0
+Nepal,Saudi Arabia,1,1,0,0,100.0,0.0
+Nepal,South Africa,1,0,1,0,0.0,100.0
+Gambia,Lesotho,1,1,0,0,100.0,0.0
+Oman,Sri Lanka,1,0,1,0,0.0,100.0
+Oman,Zimbabwe,1,0,1,0,0.0,100.0
+Norway,Turkey,1,1,0,0,100.0,0.0
+Oman,Pakistan,1,0,1,0,0.0,100.0
+Oman,Philippines,1,1,0,0,100.0,0.0
+Gambia,Nigeria,1,0,1,0,0.0,100.0
+Oman,Samoa,1,1,0,0,100.0,0.0
+Greece,Portugal,1,0,1,0,0.0,100.0
+Bahrain,Philippines,1,1,0,0,100.0,0.0
+Bahrain,Ireland,1,0,1,0,0.0,100.0
+Greece,Romania,1,0,1,0,0.0,100.0
+Greece,Serbia,1,1,0,0,100.0,0.0
+Greece,Spain,1,0,1,0,0.0,100.0
+Belize,Canada,1,0,1,0,0.0,100.0
+Belize,Cayman Islands,1,0,1,0,0.0,100.0
+Greece,Sweden,1,0,1,0,0.0,100.0
+Belize,Suriname,1,0,1,0,0.0,100.0
+Belize,United States of America,1,0,1,0,0.0,100.0
+Gibraltar,Slovenia,1,0,1,0,0.0,100.0
+Belgium,Jersey,1,0,1,0,0.0,100.0
+Gibraltar,Sweden,1,0,1,0,0.0,100.0
+Gibraltar,Switzerland,1,0,1,0,0.0,100.0
+Belgium,Spain,1,1,0,0,100.0,0.0
+Greece,Israel,1,0,1,0,0.0,100.0
+Croatia,Greece,1,1,0,0,100.0,0.0
+Belgium,Czech Republic,1,1,0,0,100.0,0.0
+Ghana,Swaziland,1,1,0,0,100.0,0.0
+Papua New Guinea,United States of America,1,1,0,0,100.0,0.0
+England,United States of America,1,1,0,0,100.0,0.0
+Panama,Peru,1,1,0,0,100.0,0.0
+Panama,Suriname,1,1,0,0,100.0,0.0
+Panama,Turks and Caicos Island,1,1,0,0,100.0,0.0
+Uganda,West Indies,1,0,1,0,0.0,100.0
+Singapore,United Arab Emirates,1,0,1,0,0.0,100.0
+England,Zimbabwe,1,1,0,0,100.0,0.0
+United Arab Emirates,Zimbabwe,1,0,1,0,0.0,100.0
+United States of America,West Indies,1,0,1,0,0.0,100.0
+United States of America,Zimbabwe,1,0,1,0,0.0,100.0
+St Helena,Tanzania,1,0,1,0,0.0,100.0
+Swaziland,Uganda,1,0,1,0,0.0,100.0
+Tanzania,Vanuatu,1,0,1,0,0.0,100.0
+Thailand,United Arab Emirates,1,0,1,0,0.0,100.0
+Thailand,Uzbekistan,1,1,0,0,100.0,0.0
+Denmark,Turkey,1,1,0,0,100.0,0.0
+South Africa,United Arab Emirates,1,1,0,0,100.0,0.0
+South Africa,United States of America,1,1,0,0,100.0,0.0
+Austria,Portugal,1,1,0,0,100.0,0.0
+Argentina,United States of America,1,0,1,0,0.0,100.0
+Austria,Scotland,1,0,1,0,0.0,100.0
+England,Italy,1,1,0,0,100.0,0.0
+Austria,Denmark,1,0,1,0,0.0,100.0
+Austria,Finland,1,0,1,0,0.0,100.0
+Argentina,Chile,1,1,0,0,100.0,0.0
+Argentina,Canada,1,0,1,0,0.0,100.0
+England,Namibia,1,1,0,0,100.0,0.0
+England,Nepal,1,1,0,0,100.0,0.0
+Austria,Ireland,1,0,1,0,0.0,100.0
+Australia,United Arab Emirates,1,1,0,0,100.0,0.0
+France,Italy,1,0,1,0,0.0,100.0
+France,Jersey,1,0,1,0,0.0,100.0
+Serbia,Switzerland,1,0,1,0,0.0,100.0
+France,Guernsey,1,0,1,0,0.0,100.0
+France,Hungary,1,0,1,0,0.0,100.0
+France,Isle of Man,1,1,0,0,100.0,0.0
+France,Israel,1,1,0,0,100.0,0.0
+Finland,Greece,1,1,0,0,100.0,0.0
+Singapore,United States of America,1,0,1,0,0.0,100.0
+Singapore,Uzbekistan,1,1,0,0,100.0,0.0
+Finland,Guernsey,1,1,0,0,100.0,0.0
+Bahamas,Mexico,1,1,0,0,100.0,0.0
+Bahamas,Suriname,1,1,0,0,100.0,0.0
+Ghana,Namibia,1,0,1,0,0.0,100.0
+Ghana,South Africa,1,0,1,0,0.0,100.0
+Ghana,St Helena,1,1,0,0,100.0,0.0
+Austria,Turkey,1,1,0,0,100.0,0.0
+Hong Kong,Sri Lanka,1,0,1,0,0.0,100.0
+Hong Kong,Thailand,1,1,0,0,100.0,0.0
+Austria,Jersey,1,0,1,0,0.0,100.0
+Australia,Namibia,1,1,0,0,100.0,0.0
+Finland,Italy,1,0,1,0,0.0,100.0
+Finland,Luxembourg,1,1,0,0,100.0,0.0
+Finland,Malta,1,1,0,0,100.0,0.0
+Hong Kong,Mongolia,1,1,0,0,100.0,0.0
+Hong Kong,Myanmar,1,1,0,0,100.0,0.0
+Hong Kong,India,1,0,1,0,0.0,100.0
+Czech Republic,Portugal,1,0,1,0,0.0,100.0
+Fiji,Japan,1,0,1,0,0.0,100.0
+Fiji,Philippines,1,0,1,0,0.0,100.0
+Czech Republic,Spain,1,0,1,0,0.0,100.0
+Belgium,Croatia,1,0,1,0,0.0,100.0
